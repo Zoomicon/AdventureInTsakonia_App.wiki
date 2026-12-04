@@ -1,4 +1,4 @@
-# in Greek
+# Greek
 
 ![](https://github.com/Zoomicon/AdventureInTsakonia_Gallery/blob/main/Gallery/Assets/Images/Screenshots/Windows/Home.png)
 
