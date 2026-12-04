@@ -1,3 +1,4 @@
-Welcome to the AdventureInTsakonia_App wiki!
+**Welcome to the AdventureInTsakonia_App wiki!**
 
-use the sidebar for navigation
+
+Please use the sidebar for navigation
