@@ -1,6 +1,3 @@
-**Welcome to the AdventureInTsakonia_App wiki! Please use the sidebar for navigation
-**
-
 # Adventure in Tsakonia
 An illustrated adventure game for teens
 
